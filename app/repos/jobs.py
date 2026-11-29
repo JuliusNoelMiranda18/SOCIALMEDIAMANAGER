@@ -87,6 +87,14 @@ def get(session: Session, job_id: int) -> Job | None:
     return session.get(Job, job_id)
 
 
+def for_campaigns(session: Session, campaign_ids: list[int]) -> list[Job]:
+    """Every job of these campaigns, newest first.
+    shortcut: no index on payload->>'campaign_id' for non-active jobs; add one if history grows."""
+    keys = [str(i) for i in campaign_ids]
+    q = select(Job).where(Job.payload["campaign_id"].astext.in_(keys)).order_by(Job.id.desc())
+    return list(session.scalars(q))
+
+
 def advance(session: Session, seconds: int) -> int:
     """Dev clock: make pending jobs due and running leases expire `seconds` sooner."""
     delta = timedelta(seconds=seconds)

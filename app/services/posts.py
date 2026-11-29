@@ -42,3 +42,7 @@ def create_post(
     post = repo.add(session, title=title, body=body, source_url=source_url, source_image=image)
     session.commit()
     return post
+
+
+def list_posts(session: Session, limit: int) -> list[Post]:
+    return repo.list_recent(session, limit)

@@ -28,6 +28,13 @@ def get(session: Session, campaign_id: int) -> Campaign | None:
     return session.scalars(q).one_or_none()
 
 
+def list_recent(session: Session, post_id: int | None, limit: int) -> list[Campaign]:
+    q = select(Campaign).options(selectinload(Campaign.entries))
+    if post_id is not None:
+        q = q.where(Campaign.post_id == post_id)
+    return list(session.scalars(q.order_by(Campaign.id.desc()).limit(limit)))
+
+
 def mark_queued(session: Session, campaign_id: int) -> None:
     """Enqueueing a publish: draft -> queued (only draft; caller commits with the job insert)."""
     q = (

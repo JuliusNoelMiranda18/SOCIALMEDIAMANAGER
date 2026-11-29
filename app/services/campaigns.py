@@ -10,6 +10,7 @@ from app.content.images import SIZES, render
 from app.content.llm import generate_caption
 from app.models import Campaign
 from app.repos import campaigns as repo
+from app.repos import jobs as jobs_repo
 from app.repos import posts as posts_repo
 from app.services.errors import NotFound
 
@@ -51,11 +52,25 @@ def create_campaign(
         for f in written:
             f.unlink(missing_ok=True)
         raise
-    return repo.get(session, campaign.id)
+    return get_campaign(session, campaign.id)
+
+
+def _with_jobs(session: Session, campaigns: list[Campaign]) -> list[Campaign]:
+    """Attach `jobs` (newest first) for CampaignOut with one query for all campaigns."""
+    by_id: dict[int, list] = {c.id: [] for c in campaigns}
+    for job in jobs_repo.for_campaigns(session, list(by_id)) if by_id else []:
+        by_id[job.campaign_id].append(job)
+    for c in campaigns:
+        c.jobs = by_id[c.id]
+    return campaigns
 
 
 def get_campaign(session: Session, campaign_id: int) -> Campaign:
     campaign = repo.get(session, campaign_id)
     if campaign is None:
         raise NotFound("campaign not found")
-    return campaign
+    return _with_jobs(session, [campaign])[0]
+
+
+def list_campaigns(session: Session, post_id: int | None, limit: int) -> list[Campaign]:
+    return _with_jobs(session, repo.list_recent(session, post_id, limit))

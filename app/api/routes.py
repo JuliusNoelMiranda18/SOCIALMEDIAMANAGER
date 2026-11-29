@@ -1,6 +1,6 @@
 from typing import Annotated
 
-from fastapi import APIRouter, Depends, Header, HTTPException, Path, Request
+from fastapi import APIRouter, Depends, Header, HTTPException, Path, Query, Request
 from fastapi.concurrency import run_in_threadpool
 from sqlalchemy.orm import Session
 
@@ -22,6 +22,7 @@ router = APIRouter()
 dev_router = APIRouter()  # included by app.main only when DEV_ENDPOINTS=true
 Db = Annotated[Session, Depends(get_session)]
 CampaignId = Annotated[PgId, Path()]
+Limit = Annotated[int, Query(ge=1, le=100)]
 
 
 @router.post("/posts", status_code=201, response_model=PostOut)
@@ -32,12 +33,22 @@ def create_post(data: PostIn, session: Db):
         raise HTTPException(422, str(e)) from e
 
 
+@router.get("/posts", response_model=list[PostOut])
+def list_posts(session: Db, limit: Limit = 50):
+    return posts.list_posts(session, limit)
+
+
 @router.post("/campaigns", status_code=201, response_model=CampaignOut)
 def create_campaign(data: CampaignIn, session: Db):
     try:
         return campaigns.create_campaign(session, data.post_id, data.platforms, data.brand_name)
     except NotFound as e:
         raise HTTPException(404, str(e)) from e
+
+
+@router.get("/campaigns", response_model=list[CampaignOut])
+def list_campaigns(session: Db, post_id: Annotated[PgId | None, Query()] = None, limit: Limit = 50):
+    return campaigns.list_campaigns(session, post_id, limit)
 
 
 @router.get("/campaigns/{campaign_id}", response_model=CampaignOut)

@@ -68,6 +68,18 @@ class EntryOut(BaseModel):
     platform_post_id: str | None
 
 
+class JobOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+    id: int
+    kind: str
+    campaign_id: int | None
+    run_at: datetime
+    status: str
+    attempts: int
+    last_error: str | None
+    locked_until: datetime | None
+
+
 class CampaignOut(BaseModel):
     model_config = ConfigDict(from_attributes=True)
     id: int
@@ -75,6 +87,7 @@ class CampaignOut(BaseModel):
     brand_name: str | None
     created_at: datetime
     entries: list[EntryOut]
+    jobs: list[JobOut]  # newest first
 
 
 def _utc_naive(d: datetime) -> datetime:
@@ -91,15 +104,3 @@ class ScheduleIn(BaseModel):
 
 class AdvanceTimeIn(BaseModel):
     seconds: int = Field(ge=1, le=86400, strict=True)
-
-
-class JobOut(BaseModel):
-    model_config = ConfigDict(from_attributes=True)
-    id: int
-    kind: str
-    campaign_id: int | None
-    run_at: datetime
-    status: str
-    attempts: int
-    last_error: str | None
-    locked_until: datetime | None

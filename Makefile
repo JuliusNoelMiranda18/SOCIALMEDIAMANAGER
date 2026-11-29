@@ -1,4 +1,4 @@
-.PHONY: env up down test lint seed probe probe5 probe1 probe2 probe6 probe3 probe4
+.PHONY: env up down test lint seed probe probe5 probe1 probe2 probe6 probe3 probe4 smoke
 env:
 	python3 scripts/make_env.py
 up:
@@ -27,3 +27,5 @@ probe3:
 	bash scripts/probes/probe3_worker_crash.sh
 probe4:
 	bash scripts/probes/probe4_webhook.sh
+smoke:
+	docker compose --profile test run --rm smoke
