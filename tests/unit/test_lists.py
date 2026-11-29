@@ -81,7 +81,21 @@ def test_campaign_list_is_not_n_plus_1():
         assert len(client.get(f"/campaigns?post_id={pid}").json()) == 5
     finally:
         event.remove(engine, "before_cursor_execute", count)
-    assert len(statements) <= 3  # campaigns, entries, jobs
+    assert len(statements) <= 4  # campaigns, entries, jobs, llm costs
+
+
+def test_campaign_cost_is_sum_of_llm_calls():
+    from app.db import SessionLocal
+    from app.models import LlmCall
+
+    c = campaign(post(), ("instagram", "x"))
+    assert c["cost_micro_usd"] == 0  # provider none: template rows cost 0
+    with SessionLocal() as s:
+        for e, cost in zip(c["entries"], (120, 30), strict=True):
+            s.query(LlmCall).filter(LlmCall.entry_id == e["id"]).update({"cost_micro_usd": cost})
+        s.commit()
+    assert client.get(f"/campaigns/{c['id']}").json()["cost_micro_usd"] == 150
+    assert client.get("/campaigns").json()[0]["cost_micro_usd"] == 150
 
 
 @pytest.mark.parametrize(

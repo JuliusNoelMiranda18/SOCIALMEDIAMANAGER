@@ -29,6 +29,8 @@ class Settings(BaseSettings):
     # Integer micro-USD per million tokens; 0 = free tier.
     price_micro_usd_per_million_input: int = 0
     price_micro_usd_per_million_output: int = 0
+    llm_max_output_tokens: int = 400  # sent as maxOutputTokens; also the budget estimate
+    llm_budget_micro_usd_per_campaign: int = 50_000  # $0.05
 
 
 settings = Settings()

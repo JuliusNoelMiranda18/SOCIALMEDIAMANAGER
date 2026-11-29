@@ -1,0 +1,62 @@
+{"post_id": "p01", "platform": "x", "reply": "Spring Sale: 40% faster checkout and 25% off every plan until April 30. #springsale", "expected_fail": "grounding"}
+{"post_id": "p01", "platform": "instagram", "reply": "Spring sale is on.\nEvery plan is 25% off until April 30.\nPro is now $49 a month.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p02", "platform": "x", "reply": "The Pro plan is now $49 a month, down from $59. Annual billing saves another 10%. #pricing", "expected_fail": null}
+{"post_id": "p02", "platform": "instagram", "reply": "New Pro pricing.\nThe Pro plan is now $29 per month.\nExisting users keep their price.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": "grounding"}
+{"post_id": "p03", "platform": "x", "reply": "We are moving to Lisbon in June. Click here to see the new office. #lisbon", "expected_fail": "banned_phrases"}
+{"post_id": "p03", "platform": "instagram", "reply": "We are moving to Lisbon!\nThe new office has room for 40 people.\nVisitors welcome.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p04", "platform": "x", "reply": "Version 3.2 of our mobile app is out with dark mode and offline drafts, so you can keep writing on the train, on a plane, in a tunnel, or anywhere the signal drops, and pick up right where you left off when you are back online again later in the day, without losing a single word of your work. #app", "expected_fail": "length"}
+{"post_id": "p04", "platform": "instagram", "reply": "Version 3.2 is here.\nDark mode and offline drafts are now in the app.\nUpdate from your app store.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p05", "platform": "x", "reply": "Thank you to the 120 people who joined us in Porto. Slides and recordings are online now. #meetup", "expected_fail": null}
+{"post_id": "p05", "platform": "instagram", "reply": "What a night in Porto.\n120 of you joined our meetup.\nSlides and recordings are online.\n\n#meetup #porto #community #events #thanks #socialmedia #marketing #content #tech #startup #people #recap", "expected_fail": "hashtags"}
+{"post_id": "p06", "platform": "x", "reply": "AMAZING news: image exports now finish 3x faster with our new rendering engine. #exports", "expected_fail": "voice"}
+{"post_id": "p06", "platform": "instagram", "reply": "Exports, but 3x faster.\nA new rendering engine means large files no longer time out.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p07", "platform": "x", "reply": "A family bakery grew weekly orders by 18% in two months with the fastest scheduler around. #smallbusiness", "expected_fail": "grounding"}
+{"post_id": "p07", "platform": "instagram", "reply": "A bakery story.\nPosting every morning helped grow weekly orders by 18% in two months.\nRead how they did it.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p08", "platform": "x", "reply": "Holiday hours: support is open 9:00 to 17:00 on December 24 and closed on December 25. #support", "expected_fail": null}
+{"post_id": "p08", "platform": "instagram", "reply": "Holiday hours #support #holidays\nOpen 9:00 to 17:00 on December 24, closed December 25.\n\n#hours #team #update", "expected_fail": "voice"}
+{"post_id": "p09", "platform": "x", "reply": "We passed 10,000 users this week!! Thank you for every post and bug report. #community", "expected_fail": "voice"}
+{"post_id": "p09", "platform": "instagram", "reply": "10,000 users!\nThank you for every post and every bug report.\nMore is coming.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p10", "platform": "x", "reply": "Every dashboard screen now works with the keyboard, and buttons have better contrast. #a11y", "expected_fail": null}
+{"post_id": "p10", "platform": "instagram", "reply": "Act now and try keyboard navigation on every screen.\nButtons have better contrast too.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": "banned_phrases"}
+{"post_id": "p11", "platform": "x", "reply": "Plan a month of posts in 45 minutes. Free webinar on March 12 at 15:00 CET. #webinar", "expected_fail": null}
+{"post_id": "p11", "platform": "instagram", "reply": "Free webinar on March 12.\nWe will plan a month of posts in 45 minutes.\nSeats are limited to 300.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p12", "platform": "x", "reply": "Two-factor sign in is here. It takes about 2 minutes to set up under Security. #security", "expected_fail": null}
+{"post_id": "p12", "platform": "instagram", "reply": "Protect your account.\nTwo-factor sign in takes about 2 minutes to set up.\nFind it under Security.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p13", "platform": "x", "reply": "From May 1 the Team plan is €99 a month. Sign up before then to keep €89. #pricing", "expected_fail": null}
+{"post_id": "p13", "platform": "instagram", "reply": "Team plan update.\nFrom May 1 it is €99 a month.\nSign up before then and keep €89.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p14", "platform": "x", "reply": "Our 2025 roadmap: analytics, a shared calendar and approvals. The calendar comes first. #roadmap", "expected_fail": null}
+{"post_id": "p14", "platform": "instagram", "reply": "Here is our 2025 roadmap.\nAnalytics, a shared calendar and approvals.\nVote in the forum.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p15", "platform": "x", "reply": "Caption suggestions now follow your brand voice. Nothing posts without your review. #captions", "expected_fail": null}
+{"post_id": "p15", "platform": "instagram", "reply": "Captions in your voice.\nSuggestions follow your brand settings, and nothing posts without you.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p16", "platform": "x", "reply": "Our team planted 500 trees with a local charity. Muddy, fun and worth it. #volunteering", "expected_fail": null}
+{"post_id": "p16", "platform": "instagram", "reply": "500 trees planted!\nA muddy, fun day with a local charity.\nThank you to everyone who came.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p17", "platform": "x", "reply": "Heads up: server maintenance Sunday 02:00 to 04:00 UTC. Scheduled posts go out right after. #maintenance", "expected_fail": null}
+{"post_id": "p17", "platform": "instagram", "reply": "Maintenance this Sunday.\nPublishing pauses from 02:00 to 04:00 UTC.\nScheduled posts go out right after.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p18", "platform": "x", "reply": "Pick images from a shared library of 2 million free photos, right in the composer. #photos", "expected_fail": null}
+{"post_id": "p18", "platform": "instagram", "reply": "2 million free photos.\nPick images from a shared library inside the composer.\nNo extra account needed.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p19", "platform": "x", "reply": "Students get 50% off any plan for 12 months with a school email. #students", "expected_fail": null}
+{"post_id": "p19", "platform": "instagram", "reply": "Students, this is for you.\n50% off any plan for 12 months.\nApply from the billing page.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p20", "platform": "x", "reply": "Sorry about the 30 minute sign in outage on Tuesday. The cause was an expired certificate, and we added an alert. #status", "expected_fail": null}
+{"post_id": "p20", "platform": "instagram", "reply": "About Tuesday.\nSign in failed for about 30 minutes because a certificate expired.\nWe added an alert.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p21", "platform": "x", "reply": "A calmer dashboard with a new typeface and shorter menus. Your settings stay put. #design", "expected_fail": null}
+{"post_id": "p21", "platform": "instagram", "reply": "A calmer dashboard.\nNew typeface, shorter menus.\nYour settings stay as they were.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p22", "platform": "x", "reply": "We are hiring 2 backend engineers, fully remote, from €60,000. Apply by February 28. #hiring", "expected_fail": null}
+{"post_id": "p22", "platform": "instagram", "reply": "We are hiring.\n2 backend engineers, remote, from €60,000.\nApply by February 28.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p23", "platform": "x", "reply": "Our fastest scheduler yet queues posts in under 1 second and retries failures on its own. #scheduler", "expected_fail": null}
+{"post_id": "p23", "platform": "instagram", "reply": "Meet the new scheduler.\nIt queues posts in under 1 second and retries on its own.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p24", "platform": "x", "reply": "Episode 12: a florist on posting with a small budget in 20 minutes a day. #podcast", "expected_fail": null}
+{"post_id": "p24", "platform": "instagram", "reply": "Episode 12 is out.\nA florist on posting with 20 minutes a day.\nListen wherever you get podcasts.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p25", "platform": "x", "reply": "Invite a friend and you both get a month free. No limit on referrals. #referrals", "expected_fail": null}
+{"post_id": "p25", "platform": "instagram", "reply": "Bring a friend.\nYou both get one month free, with no limit on referrals.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p26", "platform": "x", "reply": "A weekly digest of how your posts did, every Monday at 8:00. Switch it off any time. #digest", "expected_fail": null}
+{"post_id": "p26", "platform": "instagram", "reply": "Your week in one email.\nThe digest arrives every Monday at 8:00.\nSwitch it off any time.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p27", "platform": "x", "reply": "Our image resizing library is now open source under MIT, with 4 social formats built in. #opensource", "expected_fail": null}
+{"post_id": "p27", "platform": "instagram", "reply": "We open sourced our image resizer.\nMIT licence, 4 social formats out of the box.\nContributions welcome.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p28", "platform": "x", "reply": "Ranked #1 for ease of use by 2,500 small business owners. Thank you! #thanks", "expected_fail": null}
+{"post_id": "p28", "platform": "instagram", "reply": "Thank you!\n2,500 owners voted and ranked us #1 for ease of use.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p29", "platform": "x", "reply": "92% renewable energy last year, and 100% is the goal by 2026. #sustainability", "expected_fail": null}
+{"post_id": "p29", "platform": "instagram", "reply": "Our carbon report is out.\n92% renewable energy last year, 100% by 2026.\nRead it on our blog.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p30", "platform": "x", "reply": "The shared team calendar is in beta, free for 3 months. Drag posts between days. #calendar", "expected_fail": null}
+{"post_id": "p30", "platform": "instagram", "reply": "The team calendar is in beta.\nDrag posts between days and leave comments.\nFree for 3 months.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p31", "platform": "x", "reply": "A NASA outreach team now plans its posts with our scheduler, 4 channels from one calendar. #space", "expected_fail": null}
+{"post_id": "p31", "platform": "instagram", "reply": "A NASA outreach team now plans its posts with our scheduler.\nThey publish to 4 channels from one calendar.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}

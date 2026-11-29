@@ -1,4 +1,4 @@
-.PHONY: env up down test lint seed probe probe5 probe1 probe2 probe6 probe3 probe4 smoke
+.PHONY: env up down test lint seed probe probe5 probe1 probe2 probe6 probe3 probe4 smoke eval
 env:
 	python3 scripts/make_env.py
 up:
@@ -29,3 +29,7 @@ probe4:
 	bash scripts/probes/probe4_webhook.sh
 smoke:
 	docker compose --profile test run --rm smoke
+# The image holds a copy of the code, so the report comes back on stdout; the exit code is kept.
+eval:
+	docker compose build api >&2
+	docker compose run --rm -T api python -m evals.run > evals/REPORT.md

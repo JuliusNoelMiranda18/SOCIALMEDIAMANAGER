@@ -11,11 +11,27 @@ PLATFORM_RULES = {
         "hashtags": (1, 2),
         "tone": "punchy and direct",
         "format": "one short hook, then a link prompt",
+        "voice": {"max_exclaims": 1, "no_caps_words": True},
     },
     "instagram": {
         "max_chars": 2200,
         "hashtags": (5, 8),
         "tone": "friendly and visual",
         "format": "a hook, two or three short lines, a call to action, then the hashtags",
+        "voice": {"max_exclaims": 3, "hook_line_break": True},
     },
 }
+
+# Clickbait; any case-insensitive match fails app.content.quality.check.
+BANNED_PHRASES = [
+    "you won't believe",
+    "click here",
+    "guaranteed",
+    "100% free",
+    "act now",
+    "limited time only",
+    "best ever",
+]
+
+# Claims that must also appear in the source text (quality "grounding" check).
+SUPERLATIVES = ["#1", "fastest", "best", "only", "first", "cheapest", "most popular"]

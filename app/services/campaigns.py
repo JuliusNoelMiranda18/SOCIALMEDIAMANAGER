@@ -42,7 +42,14 @@ def create_campaign(
                 image_height=h,
             )
             entry.caption = generate_caption(
-                platform, summary, entry.id, session, title=post.title, url=post.source_url
+                platform,
+                summary,
+                entry.id,
+                session,
+                title=post.title,
+                body=post.body,
+                url=post.source_url,
+                campaign_id=campaign.id,
             )
             written.append(media / name)
             render(platform, source, post.title, brand_name).save(media / name, "PNG")
@@ -56,12 +63,14 @@ def create_campaign(
 
 
 def _with_jobs(session: Session, campaigns: list[Campaign]) -> list[Campaign]:
-    """Attach `jobs` (newest first) for CampaignOut with one query for all campaigns."""
+    """Attach `jobs` (newest first) and `cost_micro_usd` for CampaignOut: one query each."""
     by_id: dict[int, list] = {c.id: [] for c in campaigns}
     for job in jobs_repo.for_campaigns(session, list(by_id)) if by_id else []:
         by_id[job.campaign_id].append(job)
+    costs = repo.llm_costs(session, list(by_id)) if by_id else {}
     for c in campaigns:
         c.jobs = by_id[c.id]
+        c.cost_micro_usd = costs.get(c.id, 0)
     return campaigns
 
 

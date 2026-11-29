@@ -1,7 +1,7 @@
-from sqlalchemy import case, exists, select, text, update
+from sqlalchemy import case, exists, func, select, text, update
 from sqlalchemy.orm import Session, selectinload
 
-from app.models import Campaign, SocialPostEntry, WebhookEvent
+from app.models import Campaign, LlmCall, SocialPostEntry, WebhookEvent
 
 # State machine: draft -> queued -> publishing -> published | failed. 'published' is final:
 # every write below excludes it. 'failed' is left only by an explicit publish (Stage 3 retry).
@@ -33,6 +33,17 @@ def list_recent(session: Session, post_id: int | None, limit: int) -> list[Campa
     if post_id is not None:
         q = q.where(Campaign.post_id == post_id)
     return list(session.scalars(q.order_by(Campaign.id.desc()).limit(limit)))
+
+
+def llm_costs(session: Session, campaign_ids: list[int]) -> dict[int, int]:
+    """Total llm_calls.cost_micro_usd per campaign, one query; campaigns with no calls omitted."""
+    q = (
+        select(SocialPostEntry.campaign_id, func.sum(LlmCall.cost_micro_usd))
+        .join(LlmCall, LlmCall.entry_id == SocialPostEntry.id)
+        .where(SocialPostEntry.campaign_id.in_(campaign_ids))
+        .group_by(SocialPostEntry.campaign_id)
+    )
+    return {cid: int(total) for cid, total in session.execute(q)}
 
 
 def mark_queued(session: Session, campaign_id: int) -> None:

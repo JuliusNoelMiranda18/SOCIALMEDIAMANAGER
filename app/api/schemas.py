@@ -88,6 +88,7 @@ class CampaignOut(BaseModel):
     created_at: datetime
     entries: list[EntryOut]
     jobs: list[JobOut]  # newest first
+    cost_micro_usd: int  # sum of the campaign's llm_calls
 
 
 def _utc_naive(d: datetime) -> datetime:

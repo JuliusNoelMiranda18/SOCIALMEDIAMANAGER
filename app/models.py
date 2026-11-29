@@ -122,4 +122,5 @@ class LlmCall(Base):
     cost_micro_usd: Mapped[int]
     latency_ms: Mapped[int]
     status: Mapped[str] = mapped_column(String(20))
+    reason: Mapped[str | None] = mapped_column(Text)  # first failing check / error / budget
     created_at: Mapped[datetime] = mapped_column(server_default=NOW)
