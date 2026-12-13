@@ -1,0 +1,9 @@
+{
+  "mode": "full",
+  "model": "openai/gpt-oss-120b",
+  "judge_model": "openai/gpt-oss-120b",
+  "captions": 62,
+  "fallback_rate": 0.726,
+  "p95_ms": 3822,
+  "avg_tokens_per_caption": 1225
+}

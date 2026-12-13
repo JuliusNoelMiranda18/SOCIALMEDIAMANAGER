@@ -35,3 +35,14 @@ BANNED_PHRASES = [
 
 # Claims that must also appear in the source text (quality "grounding" check).
 SUPERLATIVES = ["#1", "fastest", "best", "only", "first", "cheapest", "most popular"]
+
+GROUNDING_RULE = (
+    "Use only facts in the content. Add no claims, numbers or links that are not in it."
+)
+
+CLAIM_CHECK_PROMPT = (
+    "You check a social media caption against its source post.\n"
+    "List every statement in the caption that the post does not support.\n"
+    'Reply with JSON only: {"unsupported": ["statement", ...]}. Use [] if all are supported.\n\n'
+    "Post:\n"
+)

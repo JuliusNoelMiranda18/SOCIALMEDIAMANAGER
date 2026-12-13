@@ -22,14 +22,16 @@ class Settings(BaseSettings):
     worker_poll_seconds: float = 1
     dev_endpoints: bool = False  # registers /_dev/advance-time (test clock); never in prod
     media_dir: str = "/srv/media"
-    llm_provider: str = "none"  # "none" (templates only) or "gemini"
-    gemini_api_key: str = ""
-    gemini_model: str = "gemini-2.0-flash"
+    llm_provider: str = "none"  # "none" (templates only) or "groq"
+    groq_api_key: str = ""
+    groq_model: str = "openai/gpt-oss-120b"
+    groq_judge_model: str = ""  # claim-check model; empty = groq_model
+    llm_claim_check: bool = True  # second call: is every statement in the post?
     llm_timeout_seconds: float = 10
     # Integer micro-USD per million tokens; 0 = free tier.
     price_micro_usd_per_million_input: int = 0
     price_micro_usd_per_million_output: int = 0
-    llm_max_output_tokens: int = 400  # sent as maxOutputTokens; also the budget estimate
+    llm_max_output_tokens: int = 1000  # includes reasoning tokens; also the budget estimate
     llm_budget_micro_usd_per_campaign: int = 50_000  # $0.05
 
 

@@ -35,7 +35,8 @@ def test_number_normalisation(a, b):
 
 def test_numbers_ignore_hashtags_urls_and_words():
     assert numbers("Q4 5G mp3 v2.0") == set()
-    assert names("x", "Spring Sale https://e.com/p/123?x=9 www.a.com/7 #2023") == []
+    links = "https://e.com/p/123?x=9 www.a.com/7"
+    assert names("x", f"Spring Sale {links} #2023", f"{SRC} {links}") == []
 
 
 def test_length_and_hashtags():
@@ -89,7 +90,7 @@ def test_grounding_claims(claim):
 
 def test_claims_in_source_pass_and_hashtag_claims_ignored():
     assert names("x", "Our fastest Spring Sale #best") == []
-    assert names("x", "Spring Sale https://e.com/best/1 #sale") == []
+    assert names("x", "Spring Sale https://e.com/best/1 #sale", f"{SRC} https://e.com/best/1") == []
 
 
 BODY = "We launched a new product today. It is fast and cheap! Come and see. More text."
@@ -115,4 +116,22 @@ TITLES = [
 def test_template_passes_check(platform, title, url):
     body = "One. " + title + ". Three. " + BODY
     c = template_caption(platform, title, summarize(body), url)
-    assert check(platform, c, f"{title}\n{body}") == [], c
+    assert check(platform, c, f"{title}\n{body}", url) == [], c
+
+
+def test_links_check():
+    src, url = "We shipped v3.2 using Next.js. Docs: docs.acme.com/v3", "https://acme.com/blog/3"
+    cap = "Out now. {} #a"
+
+    def got(link):
+        return [n for n, _ in check("x", cap.format(link), src, url) if n == "links"]
+
+    assert got("https://acme.com/blog/3.") == []  # the post's own url, trailing dot ignored
+    assert got("docs.acme.com/v3") == []  # bare domain from the body
+    assert got("Next.js and v3.2") == []  # not links
+    assert got("https://acme.com/blog/3?utm=x") == ["links"]
+    assert got("example.com") == ["links"]
+    assert got("bit.ly/x") == ["links"]
+    assert got("www.fake.org") == ["links"]
+    # without the post url the same link is invented
+    assert [n for n, _ in check("x", cap.format("https://acme.com/blog/3"), src)] == ["links"]

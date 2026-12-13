@@ -15,7 +15,7 @@ from app.content.quality import check
 
 FIXTURES = Path(__file__).parent / "fixtures"
 PLATFORMS = ["x", "instagram"]
-CHECKS = ["length", "hashtags", "banned_phrases", "voice", "grounding"]
+CHECKS = ["length", "hashtags", "banned_phrases", "voice", "grounding", "links"]
 
 
 def _load(name: str) -> list[dict]:
@@ -39,10 +39,12 @@ def main() -> int:
         src = f"{p['title']}\n{p['body']}"
         for platform in PLATFORMS:
             caption = template_caption(platform, p["title"], summarize(p["body"]), p.get("url"))
-            rows.append(("template", pid, platform, check(platform, caption, src), None))
+            rows.append(
+                ("template", pid, platform, check(platform, caption, src, p.get("url")), None)
+            )
     for r in replies:
         p = posts[r["post_id"]]
-        fails = check(r["platform"], r["reply"], f"{p['title']}\n{p['body']}")
+        fails = check(r["platform"], r["reply"], f"{p['title']}\n{p['body']}", p.get("url"))
         rows.append(("model", r["post_id"], r["platform"], fails, r["expected_fail"]))
 
     out = ["# Caption quality eval", ""]

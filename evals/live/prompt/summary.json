@@ -1,0 +1,9 @@
+{
+  "mode": "prompt",
+  "model": "openai/gpt-oss-120b",
+  "judge_model": null,
+  "captions": 62,
+  "fallback_rate": 0.065,
+  "p95_ms": 2548,
+  "avg_tokens_per_caption": 680
+}

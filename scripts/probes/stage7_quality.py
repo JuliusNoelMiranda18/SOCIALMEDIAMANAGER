@@ -60,8 +60,9 @@ for src, p, cap in fp:
 
 # 4. Template with an ALL-CAPS title word (backend-flagged limit).
 for title in ["NASA picks our app", "Our new API is LIVE"]:
-    cap = template_caption("x", title, "A short summary.", "https://example.com/a")
-    f = check("x", cap, title + "\nA short summary.")
+    url = "https://example.com/a"
+    cap = template_caption("x", title, "A short summary.", url)
+    f = check("x", cap, title + "\nA short summary.", url)
     expect("template passes check()", f == [], f"{title!r} -> {f}")
 
 # 2. Budget guard, direct call: zero transport requests, budget_blocked row.
@@ -79,7 +80,7 @@ old = (
     settings.price_micro_usd_per_million_output,
 )
 try:
-    settings.llm_provider = "gemini"
+    settings.llm_provider = "groq"
     settings.price_micro_usd_per_million_input = 1_000_000
     settings.price_micro_usd_per_million_output = 1_000_000
     settings.llm_budget_micro_usd_per_campaign = 10  # estimate is >= 400

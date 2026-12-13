@@ -9,6 +9,13 @@ from app.content.fragments import BANNED_PHRASES, PLATFORM_RULES, SUPERLATIVES
 Failure = tuple[str, str]  # (check_name, detail)
 
 _URL = re.compile(r"(?:https?://|www\.)\S+", re.I)
+# a URL, or a bare domain on a common TLD (example.com, bit.ly/x); '.js' and '3.2' do not match
+_LINK = re.compile(
+    r"(?:https?://|www\.)\S+"
+    r"|(?<![\w@.-])(?:[\w-]+\.)+(?:com|org|net|io|co|ai|app|dev|me|ly|gl|link|info|biz|us|uk|"
+    r"de|fr|es|pt|tv|xyz|site|online|shop|page)\b(?:/\S*)?",
+    re.I,
+)
 _HASHTAG = re.compile(r"#\w+")
 # currency? number (commas, decimals) then % / × / x / k / m; not inside a word like "Q4" or "5G"
 _NUMBER = re.compile(r"(?<![\w.,])([$€]?)(\d[\d,]*(?:\.\d+)?)(\s?%|\s?×|x|k|m)?(?!\w)", re.I)
@@ -52,7 +59,14 @@ def _voice(platform: str, caption: str, source_text: str) -> list[Failure]:
     return out
 
 
-def check(platform: str, caption: str, source_text: str) -> list[Failure]:
+def _links(caption: str, source_text: str, url: str | None) -> list[Failure]:
+    """A link in the caption must appear in the post body or its own url."""
+    known = f"{source_text}\n{url or ''}".lower()
+    found = (m.rstrip(".,;:!?)]}\"'…") for m in _LINK.findall(caption))
+    return [("links", f"link {m!r} not in post") for m in found if m.lower() not in known]
+
+
+def check(platform: str, caption: str, source_text: str, url: str | None = None) -> list[Failure]:
     """Every rule the caption breaks, in check order. [] means it passes."""
     r, out = PLATFORM_RULES[platform], []
     if len(caption) > r["max_chars"]:
@@ -68,4 +82,4 @@ def check(platform: str, caption: str, source_text: str) -> list[Failure]:
         text = _URL.sub(" ", caption) if s == "#1" else _plain(caption)  # '#1' is a claim
         if _has(s, text) and not _has(s, source_text):
             out.append(("grounding", f"claim {s!r} not in source"))
-    return out
+    return out + _links(caption, source_text, url)

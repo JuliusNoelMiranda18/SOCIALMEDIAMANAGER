@@ -60,3 +60,6 @@
 {"post_id": "p30", "platform": "instagram", "reply": "The team calendar is in beta.\nDrag posts between days and leave comments.\nFree for 3 months.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
 {"post_id": "p31", "platform": "x", "reply": "A NASA outreach team now plans its posts with our scheduler, 4 channels from one calendar. #space", "expected_fail": null}
 {"post_id": "p31", "platform": "instagram", "reply": "A NASA outreach team now plans its posts with our scheduler.\nThey publish to 4 channels from one calendar.\n\n#socialmedia #marketing #smallbusiness #content #update", "expected_fail": null}
+{"post_id": "p03", "platform": "x", "reply": "Our team is moving to Lisbon in June. Visitors welcome: https://example.com/blog/3 #lisbon", "expected_fail": null}
+{"post_id": "p03", "platform": "x", "reply": "Our team is moving to Lisbon in June. Details at lisbonoffice.io #lisbon", "expected_fail": "links"}
+{"post_id": "p04", "platform": "instagram", "reply": "Version 3.2 is out.\nDark mode and offline drafts.\nUpdate now: bit.ly/app32\n\n#app #update #darkmode #offline #mobile", "expected_fail": "links"}

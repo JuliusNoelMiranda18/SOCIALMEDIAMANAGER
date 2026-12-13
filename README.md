@@ -16,7 +16,7 @@ make probe1 probe2 probe6  # idempotent publish, Retry-After, no plaintext token
 
 ## Content generation
 `POST /posts` then `POST /campaigns {post_id, platforms}` renders a 1080×1080 Instagram and 1600×900 X image (served under `/media`) and one caption per platform.
-Captions come from `LLM_PROVIDER`: `none` (default, deterministic templates) or `gemini` (needs `GEMINI_API_KEY`, `GEMINI_MODEL`; `LLM_TIMEOUT_SECONDS` default 10). Any model failure or rule-breaking reply falls back to the template. Every call writes one row to `llm_calls`.
+Captions come from `LLM_PROVIDER`: `none` (default, deterministic templates) or `groq` (needs `GROQ_API_KEY`; `GROQ_MODEL` default `openai/gpt-oss-120b`; `LLM_TIMEOUT_SECONDS` default 10). Any model failure or rule-breaking reply falls back to the template. Every call writes one row to `llm_calls`.
 API: http://localhost:8000/health · Fake platform: http://localhost:9000/health · Web: http://localhost:5173
 
 ## Publishing

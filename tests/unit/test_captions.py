@@ -52,6 +52,9 @@ def test_is_valid_rejects():
 def test_prompt_from_fragments_and_voice_defined_once():
     p = build_prompt("x", "sum")
     assert BRAND_VOICE in p and "280" in p and "sum" in p
+    assert "Link: none" in p
+    q = build_prompt("x", "sum", "https://a.com/1")
+    assert "Link: https://a.com/1" in q and "Use only facts" in q
     hits = [f.name for f in pathlib.Path("app").rglob("*.py") if BRAND_VOICE[:30] in f.read_text()]
     assert hits == ["fragments.py"]
 

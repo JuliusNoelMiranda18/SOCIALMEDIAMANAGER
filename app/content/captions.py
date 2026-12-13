@@ -1,6 +1,11 @@
 import re
 
-from app.content.fragments import BRAND_VOICE, PLATFORM_RULES
+from app.content.fragments import (
+    BRAND_VOICE,
+    CLAIM_CHECK_PROMPT,
+    GROUNDING_RULE,
+    PLATFORM_RULES,
+)
 
 _SENTENCE = re.compile(r"(?<=[.!?])\s+")
 _FILLER_TAGS = ["#news", "#update", "#community", "#brand", "#story", "#today", "#new", "#share"]
@@ -12,15 +17,21 @@ def summarize(body: str) -> str:
     return text if len(text) <= 300 else text[:299].rstrip() + "…"
 
 
-def build_prompt(platform: str, summary: str) -> str:
+def build_prompt(platform: str, summary: str, url: str | None = None) -> str:
     r = PLATFORM_RULES[platform]
     lo, hi = r["hashtags"]
     return (
         f"{BRAND_VOICE}\n"
         f"Platform: {platform}. Tone: {r['tone']}. Format: {r['format']}.\n"
         f"Maximum {r['max_chars']} characters, {lo} to {hi} hashtags.\n"
+        f"{GROUNDING_RULE}\n"
+        f"Link: {url or 'none. Do not include any link.'}\n"
         f"Write the caption only.\n\nContent: {summary}"
     )
+
+
+def build_claim_prompt(source: str, caption: str) -> str:
+    return f"{CLAIM_CHECK_PROMPT}{source}\n\nCaption:\n{caption}"
 
 
 def hashtag_count(text: str) -> int:
