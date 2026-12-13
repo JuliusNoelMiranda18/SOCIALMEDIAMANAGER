@@ -2,5 +2,17 @@ run: make up
 seed: make seed
 test: make test
 base_url: http://localhost:8000
+other_urls:
+  dashboard: http://localhost:5173
+  fake_platform: http://localhost:9000/health
 endpoints:
   - GET /health
+  - POST /posts
+  - GET /posts
+  - POST /campaigns
+  - GET /campaigns
+  - GET /campaigns/{campaign_id}
+  - POST /campaigns/{campaign_id}/publish
+  - POST /campaigns/{campaign_id}/schedule
+  - GET /jobs/{job_id}
+  - POST /webhook/social-delivery

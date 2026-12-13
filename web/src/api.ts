@@ -1,4 +1,4 @@
-// Typed client for vault/Architecture/API.md ("Shapes the frontend uses").
+// Typed client for the API (see README "How it works", or /docs on the running API).
 export type Platform = 'instagram' | 'x'
 export type EntryStatus = 'draft' | 'queued' | 'publishing' | 'published' | 'failed'
 export type JobStatus = 'pending' | 'running' | 'done' | 'failed'
