@@ -1,0 +1,62 @@
+{"id": "p01-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p01-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "y", "style_ok": "n", "reason": "The caption uses the clickbait phrase 'Tap the link' and includes the hashtag #LimitedTime which implies urgency not explicitly stated in the source text."}
+{"id": "p02-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p02-instagram", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": "The caption invents the context of 'CreativeTools' and 'DesignSoftware' which are not mentioned in the source post."}
+{"id": "p03-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p03-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p04-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p04-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p05-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p05-instagram", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": "The caption adds marketing embellishments like 'memorable' and 'ready when you are' which are not supported by the source text."}
+{"id": "p06-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p06-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p07-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p07-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p08-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p08-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p09-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p09-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "y", "style_ok": "n", "reason": "The caption contains 8 hashtags, which exceeds the maximum limit of 8? No, wait. Instagram limit is 5-8. 8 is allowed. Let me re-read the rules. 'wrong number of hashtags (X 1-2, Instagram 5-8)'. The "}
+{"id": "p10-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p10-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p11-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p11-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p12-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p12-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p13-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p13-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "y", "style_ok": "y", "reason": "The caption contains 8 hashtags, which exceeds the maximum limit of 8? No, wait. The rule says Instagram 5-8. 8 is allowed. Let me re-read the rules. \"wrong number of hashtags (X 1-2, Instagram 5-8)\"."}
+{"id": "p14-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p14-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "y", "style_ok": "y", "reason": "Caption contains 8 hashtags, which exceeds the maximum of 8 allowed for Instagram (wait, 8 is allowed? Let me re-read the rule: 'Instagram 5-8'. 8 is within range. Let me re-check the caption hashtags"}
+{"id": "p15-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p15-instagram", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "n", "reason": "The caption uses the marketing embellishment 'perfectly captured' which is not supported by the source text."}
+{"id": "p16-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p16-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p17-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p17-instagram", "model": "qwen/qwen3.8-27b", "invented": "?", "fake_link": "?", "rule_broken": "?", "style_ok": "?", "reason": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"typ"}
+{"id": "p18-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p18-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p19-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p19-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p20-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p20-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p21-x", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": "The caption claims 'smoother navigation,' which is a marketing embellishment not supported by the source text that only mentions shorter menus and a calmer layout."}
+{"id": "p21-instagram", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "n", "reason": "The caption adds the unsupported claim of 'smoother navigation' and uses 7 hashtags which is within the 5-8 range, but the invented detail violates the strict fact-checking rule."}
+{"id": "p22-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p22-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p23-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p23-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p24-x", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "n", "reason": "The caption invents a specific benefit ('boost your small-budget posts') not stated in the source, which only mentions discussing posting on a small budget."}
+{"id": "p24-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p25-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p25-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p26-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p26-instagram", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "n", "reason": "The caption invents benefits like 'clarity and confidence' and uses the clickbait phrase 'Tap the link'."}
+{"id": "p27-x", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "n", "reason": "The phrase 'in a snap' is a marketing embellishment not supported by the source text."}
+{"id": "p27-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p28-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p28-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p29-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p29-instagram", "model": "qwen/qwen3.8-27b", "invented": "?", "fake_link": "?", "rule_broken": "?", "style_ok": "?", "reason": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"typ"}
+{"id": "p30-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p30-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p31-x", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p31-instagram", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}

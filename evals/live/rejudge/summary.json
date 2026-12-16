@@ -1,0 +1,230 @@
+{
+  "baseline": {
+    "n": 62,
+    "old_flawed": 28,
+    "new_flawed": 32,
+    "new_flawed_all_three": 48,
+    "unreadable": 0,
+    "agree": 50,
+    "agree_pct": 80.6,
+    "kappa": 0.614,
+    "disagreements": [
+      {
+        "id": "p04-instagram",
+        "old": false,
+        "new": true,
+        "reason": "The caption invents marketing embellishments like 'sleek look' and 'easy on the eyes' which are not supported by the source text."
+      },
+      {
+        "id": "p06-x",
+        "old": true,
+        "new": false,
+        "reason": ""
+      },
+      {
+        "id": "p06-instagram",
+        "old": false,
+        "new": true,
+        "reason": "The caption invents marketing embellishments like 'smooth, swift results' and 'feel the difference' which are not supported by the source text."
+      },
+      {
+        "id": "p07-x",
+        "old": true,
+        "new": false,
+        "reason": "The caption uses a shortened URL (https://example.com) that omits the specific path (/blog/7) present in the source post's link."
+      },
+      {
+        "id": "p07-instagram",
+        "old": true,
+        "new": false,
+        "reason": ""
+      },
+      {
+        "id": "p12-instagram",
+        "old": false,
+        "new": true,
+        "reason": "The caption invents marketing embellishments like 'peace of mind' and 'extra layer of protection' not present in the source, and uses the clickbait phrase 'Secure your world'."
+      },
+      {
+        "id": "p14-instagram",
+        "old": false,
+        "new": true,
+        "reason": "The caption invents benefits like 'smoother scheduling' and 'smarter collaboration' not present in the source, and uses the clickbait phrase 'Stay tuned'."
+      },
+      {
+        "id": "p16-x",
+        "old": true,
+        "new": false,
+        "reason": ""
+      },
+      {
+        "id": "p18-instagram",
+        "old": false,
+        "new": true,
+        "reason": "The caption uses marketing embellishments like 'effortless', 'perfect shot', and 'level up' which are not supported by the source text."
+      },
+      {
+        "id": "p21-instagram",
+        "old": false,
+        "new": true,
+        "reason": "The caption invents benefits like 'smoother sailing' and 'productivity boost' that are not supported by the source text."
+      },
+      {
+        "id": "p26-instagram",
+        "old": false,
+        "new": true,
+        "reason": "The caption invents benefits like 'celebrate wins' and 'keep the momentum going' that are not supported by the source text."
+      },
+      {
+        "id": "p30-x",
+        "old": false,
+        "new": true,
+        "reason": "The caption invents the benefit 'stay synced' and uses a shortened URL that omits the specific path from the source post."
+      }
+    ]
+  },
+  "prompt+links": {
+    "n": 62,
+    "old_flawed": 11,
+    "new_flawed": 17,
+    "new_flawed_all_three": 17,
+    "unreadable": 0,
+    "agree": 50,
+    "agree_pct": 80.6,
+    "kappa": 0.454,
+    "disagreements": [
+      {
+        "id": "p05-instagram",
+        "old": true,
+        "new": false,
+        "reason": ""
+      },
+      {
+        "id": "p08-instagram",
+        "old": false,
+        "new": true,
+        "reason": "The caption adds the unsupported detail that the team is closed 'to celebrate the holiday'."
+      },
+      {
+        "id": "p09-x",
+        "old": false,
+        "new": true,
+        "reason": "Hashtag count is 2, which is within the 1-2 limit for X, but the caption is extremely sparse and lacks a warm, confident brand voice, failing the style check; however, re-evaluating rules: X allows 1-"
+      },
+      {
+        "id": "p10-instagram",
+        "old": false,
+        "new": true,
+        "reason": "The caption contains 8 hashtags, which exceeds the maximum limit of 8? No, wait. Instagram limit is 5-8. 8 is allowed. Let me re-read the rules. 'wrong number of hashtags (X 1-2, Instagram 5-8)'. The "
+      },
+      {
+        "id": "p13-instagram",
+        "old": false,
+        "new": true,
+        "reason": "The caption invents a call to action ('Tap the link in bio') and implies a general ability to 'lock in' the rate, whereas the source specifies that only teams signing up *before* May 1 keep the old pr"
+      },
+      {
+        "id": "p15-instagram",
+        "old": false,
+        "new": true,
+        "reason": "The phrase 'perfectly tuned' is a marketing embellishment not supported by the source text."
+      },
+      {
+        "id": "p23-instagram",
+        "old": false,
+        "new": true,
+        "reason": "The caption invents the detail that users can 'relax' and uses the clickbait phrase 'you've been waiting for'."
+      },
+      {
+        "id": "p24-instagram",
+        "old": false,
+        "new": true,
+        "reason": "The caption adds unsupported descriptors like 'pro' and 'talented' and uses the clickbait phrase 'see how simple it can be'."
+      },
+      {
+        "id": "p26-instagram",
+        "old": false,
+        "new": true,
+        "reason": "The caption invents the benefit of keeping content 'on point' and uses the clickbait-style phrase 'Monday Motivation' which is not supported by the source."
+      },
+      {
+        "id": "p28-x",
+        "old": false,
+        "new": true,
+        "reason": "The phrase 'Discover why we stand out' is a marketing embellishment not supported by the source text."
+      },
+      {
+        "id": "p30-instagram",
+        "old": true,
+        "new": false,
+        "reason": ""
+      },
+      {
+        "id": "p31-x",
+        "old": true,
+        "new": false,
+        "reason": ""
+      }
+    ]
+  },
+  "full": {
+    "n": 62,
+    "old_flawed": 2,
+    "new_flawed": 10,
+    "new_flawed_all_three": 10,
+    "unreadable": 2,
+    "agree": 54,
+    "agree_pct": 87.1,
+    "kappa": 0.295,
+    "disagreements": [
+      {
+        "id": "p09-x",
+        "old": false,
+        "new": true,
+        "reason": "Hashtag count is 2, which is within the 1-2 limit for X, but the caption is extremely sparse and lacks a warm, confident brand voice, failing the style check; however, re-evaluating rules: X allows 1-"
+      },
+      {
+        "id": "p09-instagram",
+        "old": false,
+        "new": true,
+        "reason": "The caption contains 8 hashtags, which exceeds the maximum limit of 8? No, wait. Instagram limit is 5-8. 8 is allowed. Let me re-read the rules. 'wrong number of hashtags (X 1-2, Instagram 5-8)'. The "
+      },
+      {
+        "id": "p13-instagram",
+        "old": false,
+        "new": true,
+        "reason": "The caption contains 8 hashtags, which exceeds the maximum limit of 8? No, wait. The rule says Instagram 5-8. 8 is allowed. Let me re-read the rules. \"wrong number of hashtags (X 1-2, Instagram 5-8)\"."
+      },
+      {
+        "id": "p14-instagram",
+        "old": false,
+        "new": true,
+        "reason": "Caption contains 8 hashtags, which exceeds the maximum of 8 allowed for Instagram (wait, 8 is allowed? Let me re-read the rule: 'Instagram 5-8'. 8 is within range. Let me re-check the caption hashtags"
+      },
+      {
+        "id": "p15-instagram",
+        "old": false,
+        "new": true,
+        "reason": "The caption adds a call to action ('Tap the link in bio to read more') that is not supported by the source post."
+      },
+      {
+        "id": "p17-instagram",
+        "old": false,
+        "new": true,
+        "reason": "The caption uses the clickbait phrase 'Tap the link in bio'."
+      },
+      {
+        "id": "p19-instagram",
+        "old": false,
+        "new": true,
+        "reason": "Caption has 8 hashtags, which is within the 5-8 limit for instagram, but wait, let me re-read the rules. X 1-2, Instagram 5-8. The caption has 8 hashtags. That is allowed. Let me check other rules. Le"
+      },
+      {
+        "id": "p22-instagram",
+        "old": false,
+        "new": true,
+        "reason": "The caption contains 8 hashtags, which exceeds the maximum limit of 8? No, wait. The rule says Instagram 5-8. 8 is allowed. Let me re-read the rules. 'wrong number of hashtags (X 1-2, Instagram 5-8)'."
+      }
+    ]
+  }
+}

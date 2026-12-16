@@ -117,6 +117,9 @@ def caption_for(mode: str, key: str, model: str, judge: str, p: dict, platform: 
                 key, judge, build_claim_prompt(f"{source}\nLink: {url or 'none'}", raw), True
             )
             ms, tin, tout = ms + j_ms, tin + j_in, tout + j_out
+            if os.environ.get("EVAL_JUDGE_LOG"):  # optional: keep the raw claim-check replies
+                with open(os.environ["EVAL_JUDGE_LOG"], "a") as f:
+                    f.write(json.dumps({"id": p["id"], "platform": platform, "reply": reply}) + "\n")
             if _unsupported(reply):
                 reason = "unsupported_claim"
         except (urllib.error.URLError, KeyError, IndexError, TypeError, ValueError):

@@ -1,0 +1,9 @@
+{
+  "mode": "full",
+  "model": "openai/gpt-oss-120b",
+  "judge_model": "qwen/qwen3.8-27b",
+  "captions": 62,
+  "fallback_rate": 0.242,
+  "p95_ms": 2994,
+  "avg_tokens_per_caption": 891
+}

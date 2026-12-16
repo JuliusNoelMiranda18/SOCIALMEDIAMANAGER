@@ -1,0 +1,206 @@
+{
+  "agreed_flawed": {
+    "baseline": 24,
+    "prompt+links": 8,
+    "full": 2
+  },
+  "n_per_mode": {
+    "baseline": 62,
+    "prompt+links": 62,
+    "full": 62
+  },
+  "rows": [
+    {
+      "id": "p17-instagram",
+      "mode": "full",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p09-x",
+      "mode": "prompt+links",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p12-instagram",
+      "mode": "baseline",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p13-instagram",
+      "mode": "full",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p08-instagram",
+      "mode": "prompt+links",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p09-x",
+      "mode": "full",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p28-x",
+      "mode": "prompt+links",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p22-instagram",
+      "mode": "full",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p14-instagram",
+      "mode": "baseline",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p05-instagram",
+      "mode": "prompt+links",
+      "old_flawed": true,
+      "qwen_flawed": false
+    },
+    {
+      "id": "p06-x",
+      "mode": "baseline",
+      "old_flawed": true,
+      "qwen_flawed": false
+    },
+    {
+      "id": "p23-instagram",
+      "mode": "prompt+links",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p30-x",
+      "mode": "baseline",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p19-instagram",
+      "mode": "full",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p04-instagram",
+      "mode": "baseline",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p21-instagram",
+      "mode": "baseline",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p24-instagram",
+      "mode": "prompt+links",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p15-instagram",
+      "mode": "full",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p31-x",
+      "mode": "prompt+links",
+      "old_flawed": true,
+      "qwen_flawed": false
+    },
+    {
+      "id": "p06-instagram",
+      "mode": "baseline",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p16-x",
+      "mode": "baseline",
+      "old_flawed": true,
+      "qwen_flawed": false
+    },
+    {
+      "id": "p07-instagram",
+      "mode": "baseline",
+      "old_flawed": true,
+      "qwen_flawed": false
+    },
+    {
+      "id": "p09-instagram",
+      "mode": "full",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p15-instagram",
+      "mode": "prompt+links",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p26-instagram",
+      "mode": "baseline",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p26-instagram",
+      "mode": "prompt+links",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p14-instagram",
+      "mode": "full",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p13-instagram",
+      "mode": "prompt+links",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p18-instagram",
+      "mode": "baseline",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p10-instagram",
+      "mode": "prompt+links",
+      "old_flawed": false,
+      "qwen_flawed": true
+    },
+    {
+      "id": "p07-x",
+      "mode": "baseline",
+      "old_flawed": true,
+      "qwen_flawed": false
+    },
+    {
+      "id": "p30-instagram",
+      "mode": "prompt+links",
+      "old_flawed": true,
+      "qwen_flawed": false
+    }
+  ]
+}

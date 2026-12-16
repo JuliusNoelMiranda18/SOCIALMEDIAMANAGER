@@ -1,0 +1,5 @@
+{
+  "note": "judge_prompt_full_labels.jsonl ids (0-123) are NOT row indexes of prompt/blind.jsonl + full/blind.jsonl (reasons do not match rows at those positions; the 124 captions were evidently shuffled). The file has exactly 13 flawed rows (11 prompt + 2 full, matching README 11/62 and 2/62). Each was matched to a caption by keyword in its reason. Written BEFORE the new judge ran. Uncertain matches: label 19 (teams -> p31-x vs full p13-instagram), 49 (smoother -> p30-x), 55 (smoother navigation -> full p21-x vs prompt p21-instagram). Counts only work out with this assignment. All other rows are treated as not flawed.",
+  "prompt": ["p03-instagram","p04-instagram","p05-instagram","p18-x","p21-instagram","p27-instagram","p29-x","p29-instagram","p30-x","p30-instagram","p31-x"],
+  "full": ["p21-x","p29-x"]
+}

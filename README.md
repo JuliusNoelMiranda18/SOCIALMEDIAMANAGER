@@ -72,9 +72,10 @@ Status flow: `draft → queued → publishing → published / failed`. `publishe
 Control it with `POST :9000/_control` (`rate_limit`, `failure_rate`, `drop_response`, `latency_ms`, `forged_signature`, `webhook_url`); `POST :9000/_control/reset` clears everything. The dashboard's Demo controls use the same switches. With `DEV_ENDPOINTS=true` (the default in `.env.example`), `POST /_dev/advance-time` jumps the clock so scheduled jobs run at once. Never enable it in production.
 
 ## Evidence
-- **Tests:** `make test` runs 497 tests.
+- **Tests:** `make test` runs 501 tests.
+- **Reliability under faults:** `make probe-reliability` publishes 500 posts through 3 workers while the fake platform returns 503s, rate limits and lost replies (22% to 30% of requests faulted). Across 5 runs (2,500 posts): every post delivered, 0 duplicates, 0 lost, 0 stuck. A lost reply is answered from the idempotency store, not posted again.
 - **Offline caption eval:** `make eval` scores 31 posts and 65 recorded replies and writes `evals/REPORT.md`.
-- **Live caption eval** (optional, needs `GROQ_API_KEY`): 62 captions per run, judged blind by a separate LLM, same rubric for every row:
+- **Live caption eval** (optional, needs `GROQ_API_KEY`): 62 captions per run, scored by an LLM judge with the same rubric for every row (which model produced these labels was not recorded; a second judge from another model family scored the same captions more strictly, see "Caption judge cross-check" in `EVIDENCE.md`):
 
 | Setup | Flawed captions | Made-up links |
 |---|---|---|
@@ -92,9 +93,10 @@ Claude Code agents (a planner, backend, frontend and tester role) built the proj
 
 ## Limitations
 - Only the fake platform is supported; there are no real Instagram or X connections, by design.
-- Live caption results use 31 short made-up posts and one LLM judge, not human labels.
+- Live caption results use 31 short made-up posts and LLM judges, not human labels. A second judge model (`make rejudge`) agreed on the ordering baseline > prompt+links > full but found more flawed captions (16% vs 3% for the full mode, mostly stricter calls on marketing wording and some 8-hashtag noise), so treat the exact percentages as approximate.
 - The claim check is strict: it sends most captions to the plain template, and roughly doubles model calls and latency.
 - The link check matches the post's text exactly and knows a fixed list of domain endings.
 - The fake platform never resends a lost callback, so a lost callback leaves the post at `publishing`.
 - A failure reported by the platform is final for that post; publishing again does not retry it.
+- Under much heavier faults (`make probe-reliability-hard`: about 45% of requests faulted and one worker killed mid-run), nothing was duplicated or stuck and the killed worker's job was recovered, but 1 to 5 of 500 posts were wrongly marked `failed` although the platform had stored them: the last attempt's lost reply is retried once, and that single check can also be dropped.
 - No user accounts or login; the dashboard does not show campaign cost yet.

@@ -1,0 +1,62 @@
+{"id": "p01-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p01-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p02-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p02-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p03-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p03-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": "The caption adds the unsupported detail 'ready to create together' which is not in the source post."}
+{"id": "p04-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p04-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": "The caption adds the unsupported detail 'easier night use' to describe dark mode."}
+{"id": "p05-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p05-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p06-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p06-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p07-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p07-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p08-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p08-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": "The caption adds the unsupported detail that the team is closed 'to celebrate the holiday'."}
+{"id": "p09-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "y", "style_ok": "n", "reason": "Hashtag count is 2, which is within the 1-2 limit for X, but the caption is extremely sparse and lacks a warm, confident brand voice, failing the style check; however, re-evaluating rules: X allows 1-"}
+{"id": "p09-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p10-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p10-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "y", "style_ok": "y", "reason": "The caption contains 8 hashtags, which exceeds the maximum limit of 8? No, wait. Instagram limit is 5-8. 8 is allowed. Let me re-read the rules. 'wrong number of hashtags (X 1-2, Instagram 5-8)'. The "}
+{"id": "p11-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p11-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p12-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p12-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p13-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "n", "reason": "The caption uses the imperative 'Secure... now' which functions as a call to action similar to 'act now', violating the clickbait/urgency rules for a strict brand voice review."}
+{"id": "p13-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "n", "reason": "The caption invents a call to action ('Tap the link in bio') and implies a general ability to 'lock in' the rate, whereas the source specifies that only teams signing up *before* May 1 keep the old pr"}
+{"id": "p14-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p14-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p15-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p15-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "n", "reason": "The phrase 'perfectly tuned' is a marketing embellishment not supported by the source text."}
+{"id": "p16-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p16-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p17-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p17-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p18-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "n", "reason": "The caption uses the marketing embellishment 'instantly' which is not supported by the source text."}
+{"id": "p18-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p19-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p19-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p20-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p20-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p21-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p21-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "n", "reason": "The caption invents claims about 'smoother navigation' and 'more fluid workflow' that are not supported by the source text."}
+{"id": "p22-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p22-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p23-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p23-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "n", "reason": "The caption invents the detail that users can 'relax' and uses the clickbait phrase 'you've been waiting for'."}
+{"id": "p24-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p24-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "n", "reason": "The caption adds unsupported descriptors like 'pro' and 'talented' and uses the clickbait phrase 'see how simple it can be'."}
+{"id": "p25-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p25-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p26-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p26-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "n", "reason": "The caption invents the benefit of keeping content 'on point' and uses the clickbait-style phrase 'Monday Motivation' which is not supported by the source."}
+{"id": "p27-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p27-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "n", "reason": "The caption invents the claim that the library handles the 'most common' social formats, which is not supported by the source text."}
+{"id": "p28-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": "The phrase 'Discover why we stand out' is a marketing embellishment not supported by the source text."}
+{"id": "p28-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p29-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": "The phrase 'on track' is a marketing embellishment not supported by the source text, which only states the aim."}
+{"id": "p29-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "n", "reason": "The caption uses the marketing embellishment 'on track' which is not supported by the source text."}
+{"id": "p30-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "y", "fake_link": "n", "rule_broken": "n", "style_ok": "n", "reason": "The caption uses the marketing embellishment 'smoother' which is not supported by the source post."}
+{"id": "p30-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p31-x", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}
+{"id": "p31-instagram", "mode": "prompt+links", "model": "qwen/qwen3.8-27b", "invented": "n", "fake_link": "n", "rule_broken": "n", "style_ok": "y", "reason": ""}

@@ -39,6 +39,20 @@ def publish_campaign(
     return repo.get(session, campaign_id)
 
 
+def _reconcile(session: Session, entry: SocialPostEntry, publisher, req: PublishRequest) -> bool:
+    """ISSUE-013: the last attempt's outcome is unknown (timeout, 5xx). Replay the same key once:
+    the platform returns the stored post (or stores it now), never a second one. Not counted in
+    `attempts` (the cap bounds retries; this is a read-back). Never marks `published`."""
+    try:
+        out = publisher.publish(req)
+    except Exception:  # reconcile must not crash the entry; it falls back to failed
+        return False
+    if out.kind != "accepted":
+        return False
+    repo.mark_accepted(session, entry.id, out.platform_post_id)
+    return True
+
+
 def _publish_entry(
     session: Session, campaign: Campaign, entry: SocialPostEntry, sleep: Callable[[float], None]
 ) -> None:
@@ -70,6 +84,9 @@ def _publish_entry(
         if out.kind == "accepted":
             repo.mark_accepted(session, entry.id, out.platform_post_id)
             break  # stays 'publishing' until a verified webhook (Stage 5)
+        if out.kind == "retryable" and attempt == max_attempts:
+            if _reconcile(session, entry, publisher, req):
+                break  # the platform had stored it: accepted, awaiting the webhook (ISSUE-013)
         error, status = out.reason, "publishing"
         if out.kind == "fatal" or attempt == max_attempts:
             status = "failed"

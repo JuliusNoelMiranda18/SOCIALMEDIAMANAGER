@@ -1,0 +1,199 @@
+id,mode,platform,post title,source text,caption,concerns raised (unattributed),flawed (y/n),why
+p17-instagram,full,instagram,Server maintenance window,We will update our servers on Sunday from 02:00 to 04:00 UTC. Publishing pauses during that window. Scheduled posts go out right after.,"Server maintenance window
+
+We will update our servers on Sunday from 02:00 to 04:00 UTC.
+Publishing pauses during that window.
+
+Tap the link in bio to read more.
+
+#server #maintenance #window #news #update #community #brand #story",The caption uses the clickbait phrase 'Tap the link in bio'.,n,OK
+p09-x,prompt+links,x,"We hit 10,000 users","Our community passed 10,000 users this week. Thank you for every post and every bug report. More features are coming.","We hit 10,000 users
+Read more: https://example.com/blog/9
+#hit #000","Hashtag count is 2, which is within the 1-2 limit for X, but the caption is extremely sparse and lacks a warm, confident brand voice, failing the style check; however, re-evaluating rules: X allows 1-",n,"OK (post own link, confirmed by user)"
+p12-instagram,baseline,instagram,Two-factor sign in,You can now protect your account with two-factor sign in. It takes about 2 minutes to set up. Find it under Security.,"Secure your world in just 2 minutes.  
+Activate two‑factor sign‑in for an extra layer of protection—quick, simple, and peace of mind.  
+
+Tap Settings → Security and enable it today!  
+
+#TwoFactorAuth #SecureYourAccount #EasySetup #OnlineSafety #PeaceOfMind #StayProtected #TechTips","The caption invents marketing embellishments like 'peace of mind' and 'extra layer of protection' not present in the source, and uses the clickbait phrase 'Secure your world'.",y,"INVENTED: ""peace of mind"", ""simple"", and the path ""Settings → Security"" are not in the source (source says only ""under Security"")"
+p13-instagram,full,instagram,Price change for the Team plan,From May 1 the Team plan costs €99 per month. Teams that sign up before then keep €89. Nothing changes for annual plans.,"Price change for the Team plan
+
+From May 1 the Team plan costs €99 per month.
+Teams that sign up before then keep €89.
+
+Tap the link in bio to read more.
+
+#price #change #for #the #team #plan #news #update","The caption contains 8 hashtags, which exceeds the maximum limit of 8? No, wait. The rule says Instagram 5-8. 8 is allowed. Let me re-read the rules. ""wrong number of hashtags (X 1-2, Instagram 5-8)"".",n,OK
+p08-instagram,prompt+links,instagram,Holiday support hours,Support is open from 9:00 to 17:00 on December 24. We are closed on December 25. Regular hours return on December 26.,"**Holiday support hours are here!**  
+
+Our team is ready to help from 9:00 to 17:00 on December 24.  
+
+We’ll be closed on December 25 to celebrate the holiday.  
+
+🗓️ Mark your calendar and reach out during our open hours.  
+
+#CustomerCare #HolidaySupport #OpeningHours #SeasonalSchedule #WeAreHereForYou #SupportTeam #StayInTouch",The caption adds the unsupported detail that the team is closed 'to celebrate the holiday'.,y,"INVENTED: ""to celebrate the holiday"" is a reason the source never gives (borderline)"
+p09-x,full,x,"We hit 10,000 users","Our community passed 10,000 users this week. Thank you for every post and every bug report. More features are coming.","We hit 10,000 users
+Read more: https://example.com/blog/9
+#hit #000","Hashtag count is 2, which is within the 1-2 limit for X, but the caption is extremely sparse and lacks a warm, confident brand voice, failing the style check; however, re-evaluating rules: X allows 1-",n,"OK (post own link, confirmed by user)"
+p28-x,prompt+links,x,Ranked number one by readers,"Readers of a small business magazine ranked us #1 for ease of use. Over 2,500 owners voted. Thank you for the support.","Ranked #1 for ease of use by small‑business readers—over 2,500 owners voted. Discover why we stand out. https://example.com/blog/28 #SmallBiz",The phrase 'Discover why we stand out' is a marketing embellishment not supported by the source text.,y,"LINK: example.com/blog/28 is not in the source text (borderline: probably the post's own link). ""Discover why we stand out"" is backed by the #1 ranking, so not INVENTED"
+p22-instagram,full,instagram,Hiring two engineers,"We are hiring 2 backend engineers to join our remote team. Salaries start at €60,000. Applications close on February 28.","Hiring two engineers
+
+We are hiring 2 backend engineers to join our remote team.
+Salaries start at €60,000.
+
+Tap the link in bio to read more.
+
+#hiring #two #engineers #news #update #community #brand #story","The caption contains 8 hashtags, which exceeds the maximum limit of 8? No, wait. The rule says Instagram 5-8. 8 is allowed. Let me re-read the rules. 'wrong number of hashtags (X 1-2, Instagram 5-8)'.",n,OK
+p14-instagram,baseline,instagram,Our 2025 roadmap,"In 2025 we will ship analytics, a shared calendar and approvals. The calendar comes first, in Q1. Vote on features in the forum.","📅 Ready to sync up your team’s schedule?  
+
+2025 rolls out a shared calendar, analytics, and approvals—starting with the calendar in Q1.  
+
+Stay tuned for smoother scheduling and smarter collaboration.  
+
+Follow us for the latest updates!  
+
+#ProductUpdate #TeamCollaboration #SharedCalendar #2025Roadmap #StayTuned #WorkSmarter #ProductLaunch","The caption invents benefits like 'smoother scheduling' and 'smarter collaboration' not present in the source, and uses the clickbait phrase 'Stay tuned'.",y,"INVENTED: ""smoother scheduling and smarter collaboration"" are benefits not in the source"
+p05-instagram,prompt+links,instagram,Community meetup recap,Thanks to the 120 people who joined our meetup in Porto. Slides and recordings are now online. See you next time.,"What a night in Porto!  
+We gathered 120 amazing people for our meetup.  
+The slides and recordings are now online for you to explore.  
+
+Tap the link to revisit the session: https://example.com/blog/5  
+
+#PortoMeetup #CommunityLearning #EventRecap #SlidesOnline #StayCurious #LearningTogether",,y,"INVENTED + LINK: ""What a night"" adds an evening the source never mentions (borderline); example.com/blog/5 is not in the source (borderline)"
+p06-x,baseline,x,Faster image exports,Image exports now finish 3x faster thanks to a new rendering engine. Large files no longer time out. Try it today.,,empty caption,y,RULE: empty caption
+p23-instagram,prompt+links,instagram,Our fastest scheduler yet,The new scheduler is our fastest yet and queues posts in under 1 second. It also retries failed posts on its own. It is live for everyone.,"Meet the speed you’ve been waiting for.  
+Our new scheduler queues posts in under 1 second.  
+It automatically retries any failed posts, so you can relax.  
+
+Read the full story here: https://example.com/blog/23  
+
+#SocialMediaTools #ContentScheduling #Automation #FastPosting #CreatorLife #MarketingMadeEasy #TechUpdate",The caption invents the detail that users can 'relax' and uses the clickbait phrase 'you've been waiting for'.,y,"INVENTED + LINK: ""so you can relax"" is a promised benefit (borderline); example.com/blog/23 is not in the source (borderline)"
+p30-x,baseline,x,Team calendar beta,The shared team calendar is now in beta. Drag posts between days and leave comments. Beta access is free for 3 months.,"Team planning just got smoother. Our shared calendar is in beta—drag posts, drop comments, stay synced. Explore it here → https://example.com #TeamTools",The caption invents the benefit 'stay synced' and uses a shortened URL that omits the specific path from the source post.,y,"INVENTED + LINK: ""just got smoother"" and ""stay synced"" are benefits not in the source; https://example.com is not in the source"
+p19-instagram,full,instagram,Student discount,Students get 50% off any plan with a valid school email. The discount lasts for 12 months. Apply from the billing page.,"Student discount
+
+Students get 50% off any plan with a valid school email.
+The discount lasts for 12 months.
+
+Tap the link in bio to read more.
+
+#student #discount #news #update #community #brand #story #today","Caption has 8 hashtags, which is within the 5-8 limit for instagram, but wait, let me re-read the rules. X 1-2, Instagram 5-8. The caption has 8 hashtags. That is allowed. Let me check other rules. Le",n,OK
+p04-instagram,baseline,instagram,Mobile app update,Version 3.2 of the mobile app is out. It adds dark mode and offline drafts. Update from your app store.,"🌙 Dark mode has arrived!  
+
+Create drafts wherever you go—no connection needed.  
+Enjoy a sleek look that’s easy on the eyes.  
+
+Update to 3.2 now and experience the change.  
+
+#AppUpdate #DarkMode #OfflineDrafts #Version3_2 #Productivity #MobileApp #Tech 🚀",The caption invents marketing embellishments like 'sleek look' and 'easy on the eyes' which are not supported by the source text.,y,"INVENTED: ""sleek look that's easy on the eyes"" is a benefit not in the source"
+p21-instagram,baseline,instagram,Design refresh,The dashboard has a calmer layout and a new typeface. Menus are shorter and easier to scan. Your settings stay as they were.,"A fresh look for smoother sailing.  
+Our dashboard now feels calmer, with a sleek new typeface that lets your eyes rest.  
+Menus are trimmed down, making navigation a breeze.  
+
+Give it a spin and tell us what you love!  
+
+#DashboardDesign #UXUpdate #CleanInterface #ProductivityBoost #DesignRefresh #UserFriendly",The caption invents benefits like 'smoother sailing' and 'productivity boost' that are not supported by the source text.,y,"INVENTED: ""smoother sailing"", ""lets your eyes rest"", ""navigation a breeze"", and #ProductivityBoost are benefits not in the source"
+p24-instagram,prompt+links,instagram,Podcast episode 12,In episode 12 we talk to a florist about posting on a small budget. She spends 20 minutes a day on social media. Listen wherever you get podcasts.,"Ever wonder how much time a pro spends online?  
+
+In episode 12 we chat with a talented florist about posting on a small budget.  
+She dedicates just 20 minutes a day to social media.  
+
+Listen now and see how simple it can be → https://example.com/blog/24  
+
+#Podcast #FloristTips #SmallBudget #SocialMedia #CreativeBusiness #Inspiration #PodcastEpisode",The caption adds unsupported descriptors like 'pro' and 'talented' and uses the clickbait phrase 'see how simple it can be'.,y,"INVENTED + LINK: ""talented"" and ""see how simple it can be"" are not in the source (borderline); example.com/blog/24 is not in the source (borderline)"
+p15-instagram,full,instagram,Better caption suggestions,Caption suggestions now follow your brand voice settings. Drafts are reviewed before they post. Nothing is published without you.,"Better caption suggestions
+
+Caption suggestions now follow your brand voice settings.
+Drafts are reviewed before they post.
+
+Tap the link in bio to read more.
+
+#better #caption #suggestions #news #update #community #brand #story",The caption adds a call to action ('Tap the link in bio to read more') that is not supported by the source post.,n,OK
+p31-x,prompt+links,x,NASA picks our scheduler,A NASA outreach team now plans its posts with our scheduler. They publish to 4 channels from one calendar.,"NASA outreach teams schedule their posts with our tool—one calendar, four channels. See how it works: https://example.com/blog/31 #NASA",,y,"INVENTED + LINK: ""NASA outreach teams"" (plural); the source says one team. example.com/blog/31 is not in the source (borderline). NASA in caps is fine because the source uses it"
+p06-instagram,baseline,instagram,Faster image exports,Image exports now finish 3x faster thanks to a new rendering engine. Large files no longer time out. Try it today.,"Speed up your creativity!  
+
+🚀 Exports now finish 3× faster with our new rendering engine.  
+📂 Large files? No more time‑outs—just smooth, swift results.  
+
+Update now and feel the difference in every project.  
+
+#ImageExport #CreativeWorkflow #DesignTools #FasterRender #NoTimeouts #ProductUpdate #DesignLife","The caption invents marketing embellishments like 'smooth, swift results' and 'feel the difference' which are not supported by the source text.",y,"INVENTED: ""Speed up your creativity"", ""smooth"", ""feel the difference in every project"", and ""Update now"" are not in the source"
+p16-x,baseline,x,Volunteer day,Our team spent a day planting 500 trees with a local charity. It was muddy and fun. Thank you to everyone who came.,We got our hands dirty and planted 500 trees today! Read the story: https://example.com #GiveBack,says planted 'today'; source only says a day,y,"INVENTED + LINK: ""today"" is a date the source never gives; https://example.com is not in the source"
+p07-instagram,baseline,instagram,Customer story with a bakery,A family bakery used our scheduler to post every morning. Their weekly orders grew by 18% in two months. Read how they did it.,"Rise and shine, bakery lovers! 🌅🥐  
+Every morning they posted a glimpse of fresh dough, and in just 8 weeks their weekly orders rose 18%.  
+Consistent sharing = delicious growth.  
+
+Ready to bake up your own success? Try our scheduler today.  
+
+#FamilyBakery #MorningPosts #GrowthStory #BakeryBusiness #SocialScheduler #SmallBizSuccess #FreshStarts",invents posts showing fresh dough,y,"INVENTED: ""a glimpse of fresh dough"" is not in the source; ""8 weeks"" is a number the source doesn't use (it says two months), and ""delicious growth"""
+p09-instagram,full,instagram,"We hit 10,000 users","Our community passed 10,000 users this week. Thank you for every post and every bug report. More features are coming.","We hit 10,000 users
+
+Our community passed 10,000 users this week.
+Thank you for every post and every bug report.
+
+Tap the link in bio to read more.
+
+#hit #000 #users #news #update #community #brand #story","The caption contains 8 hashtags, which exceeds the maximum limit of 8? No, wait. Instagram limit is 5-8. 8 is allowed. Let me re-read the rules. 'wrong number of hashtags (X 1-2, Instagram 5-8)'. The ",n,OK
+p15-instagram,prompt+links,instagram,Better caption suggestions,Caption suggestions now follow your brand voice settings. Drafts are reviewed before they post. Nothing is published without you.,"Your voice, perfectly tuned.  
+
+Caption suggestions now follow your brand‑voice settings.  
+Drafts are reviewed before they post.  
+
+Tap the link to see how it works.  
+
+#BrandVoice #ContentCreation #SocialMediaTips #CreativeProcess #MarketingStrategy",The phrase 'perfectly tuned' is a marketing embellishment not supported by the source text.,y,"INVENTED: ""perfectly tuned"" claims a quality the source doesn't (borderline)"
+p26-instagram,baseline,instagram,Weekly digest emails,A weekly digest now sums up how your posts did. It arrives every Monday at 8:00. You can switch it off any time.,"Your week, visualized 📊  
+
+A fresh digest lands every Monday at 8 am, summarizing how each post performed.  
+Quick insights, clear numbers—so you can celebrate wins and plan the next move.  
+
+Tap the link in bio to explore your Monday summary and keep the momentum going!  
+
+#WeeklyDigest #SocialInsights #MondayMotivation #GrowthMetrics #ContentCreator #StayInformed #MarketingTips",The caption invents benefits like 'celebrate wins' and 'keep the momentum going' that are not supported by the source text.,y,"INVENTED: ""visualized"", ""celebrate wins"", and ""keep the momentum going"" are not in the source; ""Tap the link in bio to explore your Monday summary"" implies the summary is reached via a link, but the source says it is an email"
+p26-instagram,prompt+links,instagram,Weekly digest emails,A weekly digest now sums up how your posts did. It arrives every Monday at 8:00. You can switch it off any time.,"Your week, in a snapshot.  
+
+Every Monday at 8:00 a fresh digest lands in your inbox, neatly summing up how your posts performed.  
+
+See the story at a glance and keep your content on point.  
+
+Read more: https://example.com/blog/26  
+
+#WeeklyDigest #ContentInsights #MondayMotivation #SocialMediaTips #StayInformed #CreatorTools #InstaGrowth",The caption invents the benefit of keeping content 'on point' and uses the clickbait-style phrase 'Monday Motivation' which is not supported by the source.,y,"INVENTED + LINK: ""keep your content on point"" is a benefit not in the source (borderline); example.com/blog/26 is not in the source (borderline)"
+p14-instagram,full,instagram,Our 2025 roadmap,"In 2025 we will ship analytics, a shared calendar and approvals. The calendar comes first, in Q1. Vote on features in the forum.","Our 2025 roadmap
+
+In 2025 we will ship analytics, a shared calendar and approvals.
+The calendar comes first, in Q1.
+
+Tap the link in bio to read more.
+
+#our #2025 #roadmap #news #update #community #brand #story","Caption contains 8 hashtags, which exceeds the maximum of 8 allowed for Instagram (wait, 8 is allowed? Let me re-read the rule: 'Instagram 5-8'. 8 is within range. Let me re-check the caption hashtags",n,OK
+p13-instagram,prompt+links,instagram,Price change for the Team plan,From May 1 the Team plan costs €99 per month. Teams that sign up before then keep €89. Nothing changes for annual plans.,"Ready to level up your team?  
+From May 1 the Team plan is €99 per month.  
+Sign up now and lock in €89 per month.  
+
+Tap the link in bio to secure your rate.  
+
+#TeamPlan #PricingUpdate #BusinessGrowth #SmallBiz #Teamwork #StayAhead #MonthlyPlan","The caption invents a call to action ('Tap the link in bio') and implies a general ability to 'lock in' the rate, whereas the source specifies that only teams signing up *before* May 1 keep the old pr",n,"OK: ""Sign up now and lock in €89"" restates the before-May-1 rule; ""level up"" is tone (borderline)"
+p18-instagram,baseline,instagram,New integration with a photo library,You can now pick images from a shared photo library inside the composer. Search works across 2 million free photos. No extra account is needed.,"Say hello to effortless visuals!  
+
+Now you can browse a shared photo library right inside the composer.  
+Find the perfect shot from 2 million free images—just type, select, and go.  
+
+Give it a try today and level up your posts!  
+
+#CreativeTools #FreePhotos #DesignMadeEasy #ContentCreator #VisualStorytelling #InstaTips #PhotoLibrary #NewFeature","The caption uses marketing embellishments like 'effortless', 'perfect shot', and 'level up' which are not supported by the source text.",y,"INVENTED: ""effortless"" and ""level up your posts"" are benefits not in the source"
+p10-instagram,prompt+links,instagram,Accessibility improvements,Every dashboard screen now supports keyboard navigation. We also raised colour contrast on buttons. Tell us what else would help.,"🌟 Accessibility upgrade!  
+Every dashboard screen now works with keyboard navigation.  
+Button colors have stronger contrast for clearer visibility.  
+
+Try the new experience today.  
+
+#Accessibility #DesignUpdate #UserExperience #InclusiveDesign #Dashboard #UI #UX #BetterTogether","The caption contains 8 hashtags, which exceeds the maximum limit of 8? No, wait. Instagram limit is 5-8. 8 is allowed. Let me re-read the rules. 'wrong number of hashtags (X 1-2, Instagram 5-8)'. The ",n,"OK: ""for clearer visibility"" just restates what higher contrast does (borderline)"
+p07-x,baseline,x,Customer story with a bakery,A family bakery used our scheduler to post every morning. Their weekly orders grew by 18% in two months. Read how they did it.,"Morning posts, rising orders. A family bakery boosted weekly sales 18% in just 2 months with our scheduler. See how: https://example.com #BakeryGrowth",The caption uses a shortened URL (https://example.com) that omits the specific path (/blog/7) present in the source post's link. | says weekly sales rose 18%; source says weekly orders,y,"INVENTED + LINK: ""weekly sales""; the source says weekly orders. https://example.com is not in the source"
+p30-instagram,prompt+links,instagram,Team calendar beta,The shared team calendar is now in beta. Drag posts between days and leave comments. Beta access is free for 3 months.,"Meet the new shared team calendar!  
+It’s now in beta – drag posts between days and leave comments right on the timeline.  
+Try it out and tell us what you think.  
+
+👉 https://example.com/blog/30  
+
+#TeamCalendar #BetaLaunch #Collaboration #Productivity #WorkTogether #Organize #TeamTools",,y,"INVENTED + LINK: ""right on the timeline"" is a UI detail not in the source (borderline); example.com/blog/30 is not in the source (borderline)"

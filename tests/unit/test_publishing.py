@@ -191,11 +191,11 @@ def test_malformed_2xx_ends_failed_with_reason(wire):
 
 def test_exhausted_entry_is_not_retried(wire):
     c = campaign()
-    fake = wire(*[httpx.Response(503)] * 5)
+    fake = wire(*[httpx.Response(503)] * 6)  # 5 attempts + 1 reconcile
     run(c["id"], wire.sleeps)
     e = run(c["id"], wire.sleeps).entries[0]  # second publish: cap already reached
     assert (e.status, e.attempts, e.last_error) == ("failed", 5, "HTTP 503")
-    assert len(fake.posts) == 5
+    assert len(fake.posts) == 6
 
 
 def test_concurrent_publishes_share_the_attempt_cap(monkeypatch):
@@ -221,7 +221,7 @@ def test_concurrent_publishes_share_the_attempt_cap(monkeypatch):
         t.join()
     with SessionLocal() as s:
         e = s.scalars(select(SocialPostEntry)).one()
-    assert e.attempts == len(fake.posts) == 5
+    assert e.attempts == 5 and len(fake.posts) == 6  # 5 attempts + 1 reconcile
     assert e.status == "failed"
 
 
@@ -233,7 +233,7 @@ def test_late_failure_never_overwrites_accepted(wire, preset):
     with SessionLocal() as s:
         s.execute(update(SocialPostEntry).values(attempts=preset))
         s.commit()
-    fake = wire(httpx.Response(503), OK)
+    fake = wire(httpx.Response(503), httpx.Response(201, json={"id": "p-other"}))
 
     def other_publish_accepted():
         with SessionLocal() as other:
@@ -244,7 +244,7 @@ def test_late_failure_never_overwrites_accepted(wire, preset):
     fake.on_post = other_publish_accepted
     e = run(c["id"], wire.sleeps).entries[0]
     assert (e.status, e.platform_post_id, e.last_error) == ("publishing", "p-other", None)
-    assert e.attempts == preset + 1 and len(fake.posts) == 1
+    assert e.attempts == preset + 1 and len(fake.posts) == 1 + (preset == 4)  # last: reconcile
 
 
 def test_late_publishing_write_never_undoes_failed():
@@ -261,3 +261,42 @@ def test_late_publishing_write_never_undoes_failed():
         s.commit()
         s.refresh(e)
     assert (e.status, e.last_error) == ("failed", "HTTP 503")
+
+
+def last_attempt(wire, reconcile):
+    """Four 429s (Retry-After 0), then a lost 5th reply, then the reconcile reply."""
+    c = campaign()
+    rl = httpx.Response(429, headers={"Retry-After": "0"})
+    fake = wire(*[rl] * 4, httpx.ReadTimeout("slow"), reconcile)
+    return fake, run(c["id"], wire.sleeps).entries[0]
+
+
+def test_last_attempt_timeout_reconciles_accepted_post(wire):
+    """ISSUE-013 (a): the platform stored the post; same key, 6th request, never `published`."""
+    fake, e = last_attempt(wire, httpx.Response(201, json={"id": "p-stored"}))
+    assert (e.status, e.platform_post_id, e.last_error) == ("publishing", "p-stored", None)
+    assert e.attempts == 5 and len(fake.posts) == 6
+    assert len({p.headers["Idempotency-Key"] for p in fake.posts}) == 1
+
+
+def test_last_attempt_timeout_without_post_fails(wire):
+    """(b): reconcile finds nothing."""
+    fake, e = last_attempt(wire, httpx.Response(503))
+    assert (e.status, e.platform_post_id, e.last_error) == ("failed", None, "ReadTimeout")
+    assert e.attempts == 5 and len(fake.posts) == 6
+
+
+def test_last_attempt_fatal_does_not_reconcile(wire):
+    """(c): a clear 4xx is final."""
+    c = campaign()
+    rl = httpx.Response(429, headers={"Retry-After": "0"})
+    fake = wire(*[rl] * 4, httpx.Response(400))
+    e = run(c["id"], wire.sleeps).entries[0]
+    assert (e.status, e.platform_post_id, e.last_error) == ("failed", None, "HTTP 400")
+    assert len(fake.posts) == 5
+
+
+def test_reconcile_crash_still_fails_entry(wire):
+    """(d): the reconcile call itself blows up; entry fails with the original error, no crash."""
+    fake, e = last_attempt(wire, RuntimeError("boom"))
+    assert (e.status, e.platform_post_id, e.last_error) == ("failed", None, "ReadTimeout")
